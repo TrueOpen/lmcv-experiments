@@ -137,7 +137,7 @@ analysis is [`reports/worker_verifier_latency_benchmark_report.md`](experiments/
   and an H100 NVL, respectively. This range is restricted to that output-length
   subset; it is not a fixed ratio for every input/output configuration. See the
   [benchmark report](experiments/worker-verifier-latency/reports/worker_verifier_latency_benchmark_report.md)
-  and [whitepaper §3.1.5](https://www.trueopen.ai/docs/whitepaper/#315-verification-cost-and-scope).
+  and [whitepaper §4.3.1](https://www.trueopen.ai/docs/whitepaper/#section-4-3-1).
 - **Qwen2.5-7B, three replay passes combined:** A separate experiment measured
   **1.9%–14.8%** as `3 × tf_full / gen`, with output fixed at **1,000 tokens**
   and input lengths of 50–8,000 tokens. It used FP16, batch size 1, vLLM 0.20.1,
